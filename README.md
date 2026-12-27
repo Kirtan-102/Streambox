@@ -11,49 +11,36 @@ Free films play for any signed-in user. A VIP film plays only after an administr
 
 > Academic project and working prototype. It is not a commercial streaming service.
 
-## Contents
-
-1. [Screenshots](#screenshots)
-2. [How to read the app (lights, badges, buttons)](#how-to-read-the-app)
-3. [How it works, step by step](#how-it-works-step-by-step)
-4. [Integrations at a glance](#integrations-at-a-glance)
-5. [Tech stack and architecture](#tech-stack-and-architecture)
-6. [Getting started](#getting-started)
-7. [Security design](#security-design)
-8. [What was tested](#what-was-tested)
-9. [Limitations and roadmap](#limitations-and-roadmap)
-10. [Conclusion](#conclusion)
-11. [Credits and licensing](#credits-and-licensing)
 
 ## Screenshots
 
 **Sign in.** Email and password, handled by Firebase Authentication. New users register from the link below the button.
 
-<img src="docs/screenshots/login.png" width="720" alt="Login screen">
+<img src="docs/login.png" width="720" alt="Login screen">
 
 **Home.** A featured banner with Play and More Info, then rows of posters. The gold VIP chip in the top bar shows this account is VIP. The magnifier opens search.
 
-<img src="docs/screenshots/home.png" width="720" alt="Home screen with banner and Trending row">
+<img src="docs/home.png" width="720" alt="Home screen with banner and Trending row">
 
 **Details and recommendations.** Poster or backdrop, rating, year, genres, description, a Play button that reflects the title state, and a "More like this" row.
 
-<img src="docs/screenshots/details.png" width="720" alt="Details page with More like this row">
+<img src="docs/details.png" width="720" alt="Details page with More like this row">
 
 **Search and genres.** Before typing, the screen recommends titles. Genre chips filter the catalogue, and typing searches TMDB and my own films.
 
-<img src="docs/screenshots/search.png" width="720" alt="Search screen with genre chips">
+<img src="docs/search.png" width="720" alt="Search screen with genre chips">
 
 **VIP required.** A non-VIP user tapping a VIP film sees this dialog. Continuing creates a pending request and opens the payment screen.
 
-<img src="docs/screenshots/vip-dialog.png" width="720" alt="VIP required dialog">
+<img src="docs/vip-dialog.png" width="720" alt="VIP required dialog">
 
 **Administration in Firebase Console.** The movie catalogue, the pending VIP request, and the user profile after approval.
 
-<img src="docs/screenshots/firestore-movies.png" width="720" alt="Firestore movies collection">
+<img src="docs/firestore-movies.png" width="720" alt="Firestore movies collection">
 
-<img src="docs/screenshots/vip-request.png" width="720" alt="Pending VIP request document">
+<img src="docs/vip-request.png" width="720" alt="Pending VIP request document">
 
-<img src="docs/screenshots/admin-approval.png" width="720" alt="User document with isVip set to true">
+<img src="docs/admin-approval.png" width="720" alt="User document with isVip set to true">
 
 *(Email addresses and user IDs are hidden in the console screenshots.)*
 
