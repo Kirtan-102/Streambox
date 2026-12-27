@@ -294,4 +294,4 @@ The prototype's limits are deliberate and documented above: manual payment check
 
 ## Author
 
-Kirtan Bhoi: [LinkedIn](www.linkedin.com/in/kirtanbhoi) | [Email]( bhoikirtan102@gmail.com)
+Kirtan Bhoi: www.linkedin.com/in/kirtanbhoi | bhoikirtan102@gmail.com
