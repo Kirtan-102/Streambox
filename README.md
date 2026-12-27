@@ -23,7 +23,7 @@ Free films play for any signed-in user. A VIP film plays only after an administr
 
 **Details and recommendations.** Poster or backdrop, rating, year, genres, description, a Play button that reflects the title state, and a "More like this" row.
 
-<img src="docs/details.png" width="720" alt="Details page with More like this row">
+<img src="docs/description.png" width="720" alt="Details page with More like this row">
 
 **Search and genres.** Before typing, the screen recommends titles. Genre chips filter the catalogue, and typing searches TMDB and my own films.
 
