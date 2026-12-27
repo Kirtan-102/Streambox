@@ -11,7 +11,6 @@ Free films play for any signed-in user. A VIP film plays only after an administr
 
 > Academic project and working prototype. It is not a commercial streaming service.
 
-
 ## Screenshots
 
 **Sign in.** Email and password, handled by Firebase Authentication. New users register from the link below the button.
