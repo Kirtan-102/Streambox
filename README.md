@@ -35,7 +35,7 @@ Free films play for any signed-in user. A VIP film plays only after an administr
 
 **Administration in Firebase Console.** The movie catalogue, the pending VIP request, and the user profile after approval.
 
-<img src="docs/firestore-movies.png" width="720" alt="Firestore movies collection">
+<img src="docs/firestore-movie.png" width="720" alt="Firestore movies collection">
 
 <img src="docs/vip-request.png" width="720" alt="Pending VIP request document">
 
